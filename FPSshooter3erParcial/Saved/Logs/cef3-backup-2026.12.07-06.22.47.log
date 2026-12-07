@@ -1,0 +1,14 @@
+[10016:2656:1207/002050.801:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[10016:1620:1207/002050.833:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[10016:2656:1207/002050.853:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[10084:22984:1207/002054.833:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-B9AFE773053678C93014CFE384F494A2 will be ignored
+[13244:17360:1207/002055.507:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-FEFD48CDFA350279329632185657B276 will be ignored
+[27744:9000:1207/002055.840:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[9124:23616:1207/002057.851:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[10016:23808:1207/002057.918:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[9124:23616:1207/002058.510:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[9124:23616:1207/002113.561:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[9124:23616:1207/002128.118:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[14636:24452:1207/002246.965:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 7-322312F1DF0D801FE8A8AD1C08A4C9F1 will be ignored
+[14636:24452:1207/002246.965:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 7-322312F1DF0D801FE8A8AD1C08A4C9F1 will be ignored
+[10016:2656:1207/002247.033:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
