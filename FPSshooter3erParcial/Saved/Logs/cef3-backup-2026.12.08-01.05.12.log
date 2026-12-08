@@ -1,0 +1,13 @@
+[3672:15092:1207/190256.565:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[3672:9024:1207/190256.597:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[3672:15092:1207/190256.617:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[22876:20332:1207/190300.187:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-E6645BBA1C9D270D75E8C80C22FA4FDA will be ignored
+[2908:26216:1207/190301.858:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-8A4C0F832FDDAA2C2CCB28CFB7DB1D43 will be ignored
+[3828:3648:1207/190303.878:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[3672:20636:1207/190304.101:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[3828:3648:1207/190304.542:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[3828:3648:1207/190315.145:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[3828:3648:1207/190326.745:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[11992:14616:1207/190512.163:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 7-8FDB13E93F0A8A4B2015AE4A857F41CE will be ignored
+[11992:14616:1207/190512.163:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 7-8FDB13E93F0A8A4B2015AE4A857F41CE will be ignored
+[3672:15092:1207/190512.229:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

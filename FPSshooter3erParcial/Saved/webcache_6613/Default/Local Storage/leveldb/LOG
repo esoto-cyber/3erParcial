@@ -1,3 +1,6 @@
-2026/12/07-18:22:10.089 5020 Reusing MANIFEST C:\Users\RYZEN\Desktop\Proyecto\3erParcial\FPSshooter3erParcial\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
-2026/12/07-18:22:10.104 5020 Recovering log #3
-2026/12/07-18:22:10.107 5020 Reusing old log C:\Users\RYZEN\Desktop\Proyecto\3erParcial\FPSshooter3erParcial\Saved\webcache_6613\Default\Local Storage\leveldb/000003.log 
+2026/12/07-19:31:20.359 7638 Reusing MANIFEST C:\Users\RYZEN\Desktop\Proyecto\3erParcial\FPSshooter3erParcial\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/07-19:31:20.364 7638 Recovering log #3
+2026/12/07-19:31:20.366 7638 Reusing old log C:\Users\RYZEN\Desktop\Proyecto\3erParcial\FPSshooter3erParcial\Saved\webcache_6613\Default\Local Storage\leveldb/000003.log 
+2026/12/07-19:31:31.802 6cb8 Level-0 table #5: started
+2026/12/07-19:31:31.808 6cb8 Level-0 table #5: 57497 bytes OK
+2026/12/07-19:31:31.813 6cb8 Delete type=0 #3
