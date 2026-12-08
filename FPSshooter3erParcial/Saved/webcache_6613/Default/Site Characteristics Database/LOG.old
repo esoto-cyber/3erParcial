@@ -1,3 +1,5 @@
-2026/12/07-23:49:26.302 21e0 Reusing MANIFEST C:\Users\RYZEN\Desktop\Proyecto\3erParcial\FPSshooter3erParcial\Saved\webcache_6613\Default\Site Characteristics Database/MANIFEST-000001
-2026/12/07-23:49:26.302 21e0 Recovering log #3
-2026/12/07-23:49:26.303 21e0 Reusing old log C:\Users\RYZEN\Desktop\Proyecto\3erParcial\FPSshooter3erParcial\Saved\webcache_6613\Default\Site Characteristics Database/000003.log 
+2026/12/08-14:45:29.718 66cc Log #3: 27 ops saved to Table #4 OK
+2026/12/08-14:45:29.720 66cc Archiving C:\Users\ALUMNO-8\Desktop\3erParcial\3erParcial\FPSshooter3erParcial\Saved\webcache_6613\Default\Site Characteristics Database/000003.log: OK
+2026/12/08-14:45:29.721 66cc Table #4: 27 entries OK
+2026/12/08-14:45:29.722 66cc Archiving C:\Users\ALUMNO-8\Desktop\3erParcial\3erParcial\FPSshooter3erParcial\Saved\webcache_6613\Default\Site Characteristics Database/MANIFEST-000001: OK
+2026/12/08-14:45:29.733 66cc **** Repaired leveldb C:\Users\ALUMNO-8\Desktop\3erParcial\3erParcial\FPSshooter3erParcial\Saved\webcache_6613\Default\Site Characteristics Database; recovered 1 files; 498 bytes. Some data may have been lost. ****

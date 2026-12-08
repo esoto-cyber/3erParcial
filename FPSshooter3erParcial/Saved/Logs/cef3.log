@@ -1,195 +1,30 @@
-[28428:18588:1208/001913.694:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[28428:27404:1208/001913.731:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[28428:18588:1208/001913.756:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[20292:2152:1208/001918.097:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-2338804790FB4B7E73A73BB12D28F0DC will be ignored
-[16576:29912:1208/001918.619:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-F024C677E8B083198A9695BE47651EFA will be ignored
-[3304:28576:1208/001918.689:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
-[28428:19356:1208/001920.398:ERROR:cast_crl.cc(443)] CRL - Verification failed.
-[6596:29620:1208/001920.494:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[6596:29620:1208/001920.536:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
-[6596:29620:1208/001928.398:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[6596:29620:1208/001937.250:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[3304:19452:1208/002123.547:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1x1
-[3304:19452:1208/002123.599:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 3440x1336
-[3304:19452:1208/002123.599:VERBOSE1:capture_resolution_chooser.cc(157)] Recomputed capture size from 1x1 to 3440x1336 (100% of ideal size)
-[3304:19452:1208/002123.729:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #27).
-[3304:19452:1208/002123.739:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #27).
-[3304:19452:1208/002123.751:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #27).
-[3304:19452:1208/002123.761:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #27).
-[3304:19452:1208/002123.772:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #27).
-[3304:19452:1208/002123.782:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #27).
-[3304:19452:1208/002123.793:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #27).
-[3304:19452:1208/002230.630:VERBOSE1:video_capture_oracle.cc(165)] Content sampler now detects animation.
-[3304:19452:1208/002233.749:VERBOSE1:video_capture_oracle.cc(173)] Content sampler detects animation ended.
-[28428:19356:1208/002236.759:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,10]
-[28428:18588:1208/002237.020:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,10]
-[28428:18588:1208/002237.020:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,10]
-[28428:18588:1208/002237.020:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,10]
-[28428:18588:1208/002237.020:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,10]
-[28428:18588:1208/002237.021:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,13]
-[28428:18588:1208/002237.021:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,13]
-[28428:18588:1208/002237.021:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,13]
-[28428:18588:1208/002237.021:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,13]
-[28428:18588:1208/002237.912:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
-[28428:18588:1208/002237.912:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
-[28428:19356:1208/003310.291:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=68})
-[28428:19356:1208/003311.281:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=69})
-[28428:19356:1208/003314.282:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=70})
-[28428:19356:1208/003315.288:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=71})
-[28428:19356:1208/003316.296:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=70})
-[28428:19356:1208/003319.298:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=72})
-[28428:19356:1208/003321.293:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=73})
-[28428:19356:1208/003322.295:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=72})
-[28428:19356:1208/003325.293:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=71})
-[28428:19356:1208/003328.283:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=73})
-[28428:19356:1208/003329.284:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=72})
-[28428:19356:1208/003332.300:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=73})
-[28428:19356:1208/003333.294:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=75})
-[28428:19356:1208/003335.298:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=74})
-[28428:19356:1208/003336.307:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=75})
-[28428:19356:1208/003338.298:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=74})
-[28428:19356:1208/003340.294:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=75})
-[28428:19356:1208/003342.299:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=74})
-[28428:19356:1208/003343.302:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=72})
-[28428:19356:1208/003345.298:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=73})
-[28428:19356:1208/003346.315:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=74})
-[28428:19356:1208/003347.297:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=75})
-[28428:19356:1208/003348.296:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=74})
-[28428:19356:1208/003351.323:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=72})
-[28428:19356:1208/003353.318:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=73})
-[28428:19356:1208/003354.308:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=72})
-[28428:19356:1208/003356.319:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=71})
-[28428:19356:1208/003359.320:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=72})
-[28428:19356:1208/003400.312:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=73})
-[28428:19356:1208/003401.303:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=74})
-[28428:19356:1208/003402.307:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=73})
-[28428:19356:1208/003406.324:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=74})
-[28428:19356:1208/003407.385:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=100})
-[28428:18588:1208/003430.861:VERBOSE1:device_event_log_impl.cc(198)] [00:34:30.862] Display: EVENT: screen_win.cc:893 Displays updated, count: 1
-[28428:18588:1208/003430.862:VERBOSE1:device_event_log_impl.cc(198)] [00:34:30.862] Display: EVENT: screen_win.cc:895 Display[1453385113] bounds=[0,0 3440x1440], workarea=[0,0 3440x1392], scale=1, rotation=0, panel_rotation=0 external detected
-[28428:18588:1208/003430.875:VERBOSE1:device_event_log_impl.cc(198)] [00:34:30.875] Display: EVENT: screen_win.cc:893 Displays updated, count: 1
-[28428:18588:1208/003430.875:VERBOSE1:device_event_log_impl.cc(198)] [00:34:30.875] Display: EVENT: screen_win.cc:895 Display[1453385113] bounds=[0,0 3440x1440], workarea=[0,0 3440x1392], scale=1, rotation=0, panel_rotation=0 external detected
-[28428:18588:1208/003438.360:VERBOSE1:device_event_log_impl.cc(198)] [00:34:38.361] Display: EVENT: screen_win.cc:893 Displays updated, count: 1
-[28428:18588:1208/003438.360:VERBOSE1:device_event_log_impl.cc(198)] [00:34:38.361] Display: EVENT: screen_win.cc:895 Display[1453385113] bounds=[0,0 3440x1440], workarea=[0,0 3440x1392], scale=1, rotation=0, panel_rotation=0 external detected
-[28428:19356:1208/003448.344:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=59})
-[28428:19356:1208/003450.340:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=58})
-[28428:19356:1208/003454.355:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=59})
-[28428:19356:1208/003455.346:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=60})
-[28428:19356:1208/003456.343:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=61})
-[28428:19356:1208/003500.344:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=62})
-[28428:19356:1208/003504.345:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=61})
-[28428:19356:1208/003510.355:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=60})
-[28428:19356:1208/003511.362:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=59})
-[28428:19356:1208/003512.360:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=58})
-[28428:19356:1208/003515.360:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=57})
-[28428:19356:1208/003516.367:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=56})
-[28428:19356:1208/003518.367:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=55})
-[28428:19356:1208/003519.368:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=56})
-[28428:19356:1208/003521.360:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=57})
-[28428:19356:1208/003523.364:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=58})
-[28428:19356:1208/003527.372:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=59})
-[28428:19356:1208/003528.364:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=60})
-[28428:19356:1208/003529.376:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=61})
-[28428:19356:1208/003530.366:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=60})
-[28428:19356:1208/003535.387:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=61})
-[28428:19356:1208/003536.380:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=62})
-[28428:19356:1208/003538.379:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=61})
-[28428:19356:1208/003541.383:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=63})
-[28428:19356:1208/003544.379:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=64})
-[28428:19356:1208/003545.378:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=65})
-[28428:19356:1208/003546.382:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=64})
-[28428:19356:1208/003547.383:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=63})
-[6596:29620:1208/003549.354:VERBOSE1:network_delegate.cc(36)] NetworkDelegate::NotifyBeforeURLRequest: https://optimizationguide-pa.googleapis.com/v1:GetModels?key=dummytoken
-[6596:29620:1208/003549.373:VERBOSE1:tls_handshaker.cc(105)] TlsClient: Continuing handshake
-[6596:29620:1208/003549.374:VERBOSE1:tls_handshaker.cc(126)] TlsClient: SSL_do_handshake returned when entering early data. After retry, rv=-1, SSL_in_early_data=1
-[28428:19356:1208/003549.382:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=62})
-[6596:29620:1208/003549.611:VERBOSE1:tls_handshaker.cc(105)] TlsClient: Continuing handshake
-[6596:29620:1208/003549.611:VERBOSE1:tls_handshaker.cc(105)] TlsClient: Continuing handshake
-[6596:29620:1208/003549.611:VERBOSE1:tls_client_handshaker.cc(528)] Client: handshake finished
-[28428:19356:1208/003551.389:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=60})
-[28428:19356:1208/003555.386:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=59})
-[28428:19356:1208/003556.387:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=58})
-[28428:19356:1208/003558.391:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=59})
-[28428:19356:1208/003600.388:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=60})
-[28428:19356:1208/003602.390:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=59})
-[28428:19356:1208/003607.394:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=58})
-[28428:19356:1208/003609.407:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=57})
-[28428:19356:1208/003613.401:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=56})
-[28428:19356:1208/003616.410:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=57})
-[28428:19356:1208/003617.400:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=58})
-[28428:19356:1208/003627.405:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=59})
-[28428:19356:1208/003631.413:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=60})
-[28428:19356:1208/003633.414:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=61})
-[28428:19356:1208/003634.416:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=62})
-[28428:19356:1208/003635.408:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=63})
-[28428:19356:1208/003636.428:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=64})
-[28428:19356:1208/003637.417:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=63})
-[28428:19356:1208/003639.428:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=64})
-[28428:19356:1208/003640.560:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=66})
-[28428:18588:1208/003640.810:VERBOSE1:device_event_log_impl.cc(198)] [00:36:40.810] Display: EVENT: screen_win.cc:893 Displays updated, count: 1
-[28428:18588:1208/003640.810:VERBOSE1:device_event_log_impl.cc(198)] [00:36:40.811] Display: EVENT: screen_win.cc:895 Display[1453385113] bounds=[0,0 3440x1440], workarea=[0,0 3440x1392], scale=1, rotation=0, panel_rotation=0 external detected
-[28428:18588:1208/003640.828:VERBOSE1:device_event_log_impl.cc(198)] [00:36:40.828] Display: EVENT: screen_win.cc:893 Displays updated, count: 1
-[28428:18588:1208/003640.828:VERBOSE1:device_event_log_impl.cc(198)] [00:36:40.828] Display: EVENT: screen_win.cc:895 Display[1453385113] bounds=[0,0 3440x1440], workarea=[0,0 3440x1392], scale=1, rotation=0, panel_rotation=0 external detected
-[28428:19356:1208/003641.596:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=64})
-[28428:19356:1208/003642.596:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=100})
-[28428:18588:1208/003727.207:VERBOSE1:device_event_log_impl.cc(198)] [00:37:27.207] Display: EVENT: screen_win.cc:893 Displays updated, count: 1
-[28428:18588:1208/003727.207:VERBOSE1:device_event_log_impl.cc(198)] [00:37:27.207] Display: EVENT: screen_win.cc:895 Display[1453385113] bounds=[0,0 3440x1440], workarea=[0,0 3440x1392], scale=1, rotation=0, panel_rotation=0 external detected
-[28428:18588:1208/003727.283:VERBOSE1:device_event_log_impl.cc(198)] [00:37:27.283] Display: EVENT: screen_win.cc:893 Displays updated, count: 1
-[28428:18588:1208/003727.283:VERBOSE1:device_event_log_impl.cc(198)] [00:37:27.283] Display: EVENT: screen_win.cc:895 Display[1453385113] bounds=[0,0 3440x1440], workarea=[0,0 3440x1392], scale=1, rotation=0, panel_rotation=0 external detected
-[28428:19356:1208/003740.453:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=70})
-[28428:19356:1208/003741.451:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=71})
-[28428:19356:1208/003745.055:VERBOSE1:media_stream_manager.cc(1533)] MSPL::OnSpeedLimitChange({this=0000760C001B6D40}, {new_limit=100})
-[28428:18588:1208/003745.057:VERBOSE1:frame_host_impl.cc(515)] frame 8-9C606AE01DF0600EC45EDC0D9A90D4DD (sub) detached (reason=RENDER_FRAME_DELETED, is_connected=1)
-[10740:19116:1208/003745.057:VERBOSE1:dispatcher.cc(596)] Num tracked contexts: 1
-[10740:19116:1208/003745.058:VERBOSE1:frame_impl.cc(620)] frame 8-9C606AE01DF0600EC45EDC0D9A90D4DD disconnected (reason=DETACHED, current_state=CONNECTION_ACKED, FRAME_INVALID)
-[10740:19116:1208/003745.058:VERBOSE1:frame_impl.cc(620)] frame 8-EB1CD3FEE2669A939C240B4C1CD908DB disconnected (reason=BROWSER_FRAME_DISCONNECT, current_state=CONNECTION_ACKED)
-[10740:19116:1208/003745.058:VERBOSE1:frame_impl.cc(633)] frame 8-EB1CD3FEE2669A939C240B4C1CD908DB connection retry scheduled
-[28428:18588:1208/003745.058:VERBOSE1:frame_host_impl.cc(515)] frame 8-EB1CD3FEE2669A939C240B4C1CD908DB (main) detached (reason=NEW_MAIN_FRAME, is_connected=1)
-[10740:19116:1208/003745.058:VERBOSE1:script_context.cc(164)] Destroyed context for extension
-  extension id: 
-  effective extension id: 
-[10740:19116:1208/003745.058:VERBOSE1:script_context.cc(164)] Destroyed context for extension
-  extension id: 
-  effective extension id: 
-[28428:18588:1208/003745.060:VERBOSE1:frame_host_impl.cc(515)] frame A-CB911BFDB2567B6FE3E819A7BA587E60 (sub) detached (reason=RENDER_FRAME_DELETED, is_connected=1)
-[3356:30448:1208/003745.060:VERBOSE1:dispatcher.cc(596)] Num tracked contexts: 1
-[3356:30448:1208/003745.060:VERBOSE1:frame_impl.cc(620)] frame 7-24710C8CF0F056076194473651B06170 disconnected (reason=DETACHED, current_state=CONNECTION_ACKED, FRAME_INVALID)
-[28428:18588:1208/003745.061:VERBOSE1:frame_host_impl.cc(515)] frame A-8614CB78009DF6A4FB74F9BDF74BB352 (sub) detached (reason=RENDER_FRAME_DELETED, is_connected=1)
-[3356:30448:1208/003745.061:VERBOSE1:script_context.cc(164)] Destroyed context for extension
-  extension id: 
-  effective extension id: 
-[3356:30448:1208/003745.061:VERBOSE1:script_context.cc(164)] Destroyed context for extension
-  extension id: 
-  effective extension id: 
-[19316:1924:1208/003745.061:VERBOSE1:dispatcher.cc(596)] Num tracked contexts: 1
-[19316:1924:1208/003745.061:VERBOSE1:frame_impl.cc(620)] frame A-8614CB78009DF6A4FB74F9BDF74BB352 disconnected (reason=DETACHED, current_state=CONNECTION_ACKED, FRAME_INVALID)
-[28428:18588:1208/003745.061:VERBOSE1:frame_host_impl.cc(515)] frame 7-24710C8CF0F056076194473651B06170 (sub) detached (reason=RENDER_FRAME_DELETED, is_connected=1)
-[3356:30448:1208/003745.062:VERBOSE1:frame_impl.cc(620)] frame 7-3E38079DCE4EEAB73644DDC29A08C64C disconnected (reason=BROWSER_FRAME_DISCONNECT, current_state=CONNECTION_ACKED)
-[3356:30448:1208/003745.062:VERBOSE1:frame_impl.cc(633)] frame 7-3E38079DCE4EEAB73644DDC29A08C64C connection retry scheduled
-[19316:1924:1208/003745.062:VERBOSE1:dispatcher.cc(596)] Num tracked contexts: 0
-[19316:1924:1208/003745.062:VERBOSE1:frame_impl.cc(620)] frame A-CB911BFDB2567B6FE3E819A7BA587E60 disconnected (reason=DETACHED, current_state=CONNECTION_ACKED, FRAME_INVALID)
-[28428:18588:1208/003745.062:VERBOSE1:frame_host_impl.cc(515)] frame 7-3E38079DCE4EEAB73644DDC29A08C64C (main) detached (reason=NEW_MAIN_FRAME, is_connected=1)
-[19316:1924:1208/003745.064:VERBOSE1:script_context.cc(164)] Destroyed context for extension
-  extension id: 
-  effective extension id: 
-[19316:1924:1208/003745.064:VERBOSE1:script_context.cc(164)] Destroyed context for extension
-  extension id: 
-  effective extension id: 
-[28428:18588:1208/003745.078:VERBOSE1:account_reconcilor.cc(264)] AccountReconcilor::Shutdown
-[28428:18588:1208/003745.078:VERBOSE1:account_reconcilor.cc(718)] AccountReconcilor::AbortReconcile: try again later
-[28428:18588:1208/003745.078:VERBOSE1:account_reconcilor.cc(827)] AccountReconcilor::CalculateIfMultiloginReconcileIsDone: Error was 
-[28428:18588:1208/003745.078:VERBOSE1:account_reconcilor.cc(313)] AccountReconcilor::UnregisterWithIdentityManager
-[28428:18588:1208/003745.078:VERBOSE1:account_reconcilor.cc(286)] AccountReconcilor::UnregisterWithContentSettings
-[28428:18588:1208/003745.078:VERBOSE1:gaia_cookie_manager_service.cc(628)] GaiaCookieManagerService::CancelAll
-[28428:18588:1208/003745.078:VERBOSE1:mutable_profile_oauth2_token_service_delegate.cc(752)] MutablePO2TS::Shutdown
-[28428:18588:1208/003745.078:VERBOSE1:mutable_profile_oauth2_token_service_delegate.cc(235)] MutablePO2TS::~MutablePO2TS
-[28428:18588:1208/003745.079:VERBOSE1:device_event_log_impl.cc(198)] [00:37:45.078] Bluetooth: EVENT: bluetooth_api.cc:109 BluetoothAPI: Shutdown
-[28428:18588:1208/003745.080:VERBOSE1:account_reconcilor.cc(193)] AccountReconcilor::~AccountReconcilor
-[28428:18588:1208/003745.080:VERBOSE1:device_event_log_impl.cc(198)] [00:37:45.079] Bluetooth: EVENT: bluetooth_api.cc:95 ~BluetoothAPI: 0000760C00339A00
-[28428:19356:1208/003745.084:VERBOSE1:cast_transport.cc(340)] [192.168.0.9:8009, auth=SSL_VERIFIED] Read error, peer closed the socket.
-[28428:19356:1208/003745.084:VERBOSE1:cast_socket.cc(627)] [192.168.0.9:8009, auth=SSL_VERIFIED] Close ReadyState = ReadyState::OPEN
-[28428:19356:1208/003745.085:VERBOSE1:cast_socket.cc(227)] [192.168.0.9:8009, auth=SSL_VERIFIED] Connect readyState = ReadyState::NONE
-[28428:19356:1208/003745.085:VERBOSE1:cast_socket.cc(391)] [192.168.0.9:8009, auth=SSL_VERIFIED] DoTcpConnect
-[28428:19356:1208/003745.204:VERBOSE1:media_stream_manager.cc(1533)] MDM::StopMonitoring([this=0000760C000E9A00])
-[28428:18588:1208/003745.213:VERBOSE1:component_updater_service.cc(180)] CrxUpdateService stopping
-[28428:18588:1208/003745.213:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[7756:2372:1208/144529.627:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[7756:2372:1208/144529.642:ERROR:os_crypt_win.cc(100)] Failed to decrypt: Clave no válida para utilizar en el estado especificado. (0x8009000B)
+[7756:29904:1208/144529.672:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[7756:2372:1208/144529.692:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[7756:15408:1208/144534.145:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\ALUMNO-8\Desktop\3erParcial\3erParcial\FPSshooter3erParcial\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\ALUMNO-8\Desktop\3erParcial\3erParcial\FPSshooter3erParcial\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[7756:15408:1208/144534.149:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\ALUMNO-8\Desktop\3erParcial\3erParcial\FPSshooter3erParcial\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\ALUMNO-8\Desktop\3erParcial\3erParcial\FPSshooter3erParcial\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[7756:15408:1208/144534.152:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\ALUMNO-8\Desktop\3erParcial\3erParcial\FPSshooter3erParcial\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\ALUMNO-8\Desktop\3erParcial\3erParcial\FPSshooter3erParcial\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[7756:15408:1208/144534.155:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\ALUMNO-8\Desktop\3erParcial\3erParcial\FPSshooter3erParcial\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\ALUMNO-8\Desktop\3erParcial\3erParcial\FPSshooter3erParcial\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[23152:22092:1208/144535.100:WARNING:backend_impl.cc(1764)] Destroying invalid entry.
+[23152:22092:1208/144535.100:ERROR:backend_impl.cc(989)] Critical error found -8
+[23152:22092:1208/144535.311:WARNING:storage_block-inl.h(138)] Failed data load.
+[23152:22092:1208/144535.311:WARNING:storage_block-inl.h(138)] Failed data load.
+[23152:22092:1208/144535.313:ERROR:entry_impl.cc(955)] Failed to save user data
+[7756:15408:1208/144535.531:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[7756:15408:1208/144535.537:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[16304:18576:1208/144535.976:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-DD704A62AB2F6AD91009926A2DC72CCC will be ignored
+[15884:15928:1208/144536.245:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-C3E473108CE1EBED6772A21F8151DC1C will be ignored
+[7756:2372:1208/144937.560:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[7756:2372:1208/152727.577:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,6]
+[7756:2372:1208/152727.577:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,6]
+[7756:2372:1208/152727.577:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,6]
+[7756:2372:1208/152727.577:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,6]
+[7756:2372:1208/152727.578:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,9]
+[7756:2372:1208/152727.579:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,9]
+[7756:2372:1208/152727.579:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,9]
+[7756:2372:1208/152727.579:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,9]
+[7756:29868:1208/152727.579:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,6]
+[7756:2372:1208/152728.748:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[7756:2372:1208/152728.749:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[7756:2372:1208/155523.232:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
